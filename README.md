@@ -1,6 +1,6 @@
 # 👋 Hi, I'm PULI AKHILESWAR
 
-💻 Frontend Developer | 🚀 Aspiring Full Stack Developer | 🤖 Deep Learning Enthusiast
+💻 Frontend Developer | 🚀 Aspiring Full Stack Developer 
 
 ---
 
